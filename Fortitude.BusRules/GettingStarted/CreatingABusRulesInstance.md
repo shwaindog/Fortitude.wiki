@@ -792,11 +792,11 @@ Finally a quick snapshot of the memory allocations for both the Batch and Single
 
 
 ### Batch Send Memory Profile
-[dotMemory profile of BatchRequestResponse](docs/wiki/images/BatchTimeSendLoadTestdotMemoryProfile.gif)
+[dotMemory profile of BatchRequestResponse](images/BatchTimeSendLoadTestdotMemoryProfile.gif)
 
 
 ### Single Request Response Memory Profile
-[dotMemory profile of Single Request Response](docs/wiki/images/SingleRequestResponseLoadTestdotMemoryProfile.gif)
+[dotMemory profile of Single Request Response](images/SingleRequestResponseLoadTestdotMemoryProfile.gif)
 
 
 The key thing to note about both these memory profiles is that the dispatching between threads does not generate any discarded heap allocations when making requests to other threads.

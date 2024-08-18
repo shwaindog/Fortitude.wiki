@@ -8,7 +8,7 @@ What actor frameworks provide are dedicated message pumps for each of your avail
 What seperates Fortitude BusRules from other Actor frameworks is the focus on speed of transfer between queues and the ability to send Zero Garbage messages to other queues.  Garbage Collection is another unacceptable pause that most trading applications and computer games try to avoid and can typically stop your application depending on your heap size any where from 20ms > 100+ ms depending on the number of objects and the generation of the heap being collected.
 While Foritude BusRules was built for Market Pricing and Trading purposes any application that needs to send 200,000 +s of messages per second to other state based items can use this Framework.  It is built as a generic Actor Framework and contains no trading or markets specific logic.
 
-![BusRules Actor Segregation Diagram](docs/wiki/images/BusRulesActorSegregation.gif)
+![BusRules Actor Segregation Diagram](images/BusRulesActorSegregation.gif)
 
 The image above describes a way a high performance actor (Rule) can asynchronously request data that would ultimately creating a blocking pause to retrieve.
 
